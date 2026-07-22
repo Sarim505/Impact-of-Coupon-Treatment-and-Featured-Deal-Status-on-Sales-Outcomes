@@ -93,28 +93,6 @@ Seaborn
 Statsmodels
 
 
-Jupyter Notebook
-📂 Repository Structure
-├── Data/
-│   └── retailCoupon.csv
-│
-├── Notebook/
-│   └── Coupon_Analysis.ipynb
-│
-├── Source_Code/
-│   └── analysis.py
-│
-├── Report/
-│   └── Research_Report.pdf
-│
-├── Images/
-│   ├── Quantity_Distribution.png
-│   ├── Revenue_Distribution.png
-│   ├── Correlation_Heatmap.png
-│   └── Treatment_vs_Featured.png
-│
-└── README.md
-
 
 🚀 Skills Demonstrated
 Data Cleaning
